@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Basic page</title>
+  </head>
+  <body>
+    <!-- Page header: this area contains the navigation bar. -->
+    <header class="page-header">
+      <!-- Navigation links point to the sections below by using their id values. -->
+      <nav class="nav-bar">
+        <a class="nav-button" href="#about">About</a>
+        <a class="nav-button" href="#history">History</a>
+        <a class="nav-button" href="#bomboklad">Bomboklad clab</a>
+      </nav>
+    </header>
+
+    <!-- Main page content. -->
+    <main class="page-content">
+      <!-- Card row: each .box is a separate information card. -->
+      <div class="box-row">
+        <div class="box">
+          <img
+            src="media/Logo/LovLaus%20logo.png"
+            alt="LovLaus logo"
+            class="box-logo"
+          />
+          <h2>Box 1</h2>
+          <p>Bomboklad</p>
+        </div>
+        <div class="box">
+          <img
+            src="media/Logo/LovLaus%20logo.png"
+            alt="LovLaus logo"
+            class="box-logo"
+          />
+          <h2>Box 2</h2>
+          <p>Bomboklad 2</p>
+        </div>
+        <div class="box">
+          <img
+            src="media/Logo/LovLaus%20logo.png"
+            alt="LovLaus logo"
+            class="box-logo"
+          />
+          <h2>Box 3</h2>
+          <p>Bomboklad 3</p>
+        </div>
+      </div>
+
+      <!-- Button row for the main actions. -->
+      <div class="button-row">
+        <button class="action-button" type="button">Click me!</button>
+        <button class="action-button" type="button">Click me too!</button>
+      </div>
+
+      <!-- Simple text block for page content. -->
+      <p class="lorem-text">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua. Quis ipsum
+        suspendisse ultrices gravida dictum fusce ut placerat orci nulla
+        pellentesque dignissim enim sit amet venenatis urna cursus massa quis
+        aliquet nibh praesent tristique magna sit amet purus gravida quis.
+      </p>
+    </main>
+
+    <!-- Sections targeted by the navigation buttons. -->
+    <section id="about" class="section">
+      <h3>About</h3>
+      <p>
+        About section content goes here. This is a short description about the
+        project or site.
+      </p>
+    </section>
+
+    <section id="history" class="section">
+      <h3>History</h3>
+      <p>
+        History section content goes here. A brief timeline or background
+        information.
+      </p>
+    </section>
+
+    <section id="bomboklad" class="section">
+      <h3>Bomboklad clab</h3>
+      <p>
+        Bomboklad clab section content goes here. Details, links or contacts
+        related to Bomboklad.
+      </p>
+    </section>
+
+    <!-- Footer area with the logo and copyright text. -->
+    <footer class="page-footer">
+      <img
+        src="media/Logo/LovLaus%20logo.png"
+        alt="LovLaus logo"
+        class="footer-logo"
+      />
+      <span> &copy; 2026 LovLaus. All rights reserved.</span>
+    </footer>
+
+    <!-- JavaScript is loaded at the end so the HTML is available first. -->
+    <script src="script.js" defer></script>
+  </body>
+</html>

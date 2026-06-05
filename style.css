@@ -1,0 +1,230 @@
+/* Global reset: removes default spacing and makes width calculations easier. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background animation changes the page color over time. */
+@keyframes pageBackground {
+  0% {
+    background-color: #18c435;
+  }
+  25% {
+    background-color: #3586c4;
+  }
+  50% {
+    background-color: #a15caa;
+  }
+  75% {
+    background-color: #1fd492;
+  }
+  100% {
+    background-color: #10be1c;
+  }
+}
+
+html,
+body {
+  animation: pageBackground 20s ease-in-out infinite;
+}
+
+/* Main page settings. */
+html {
+  background-color: #f0f4f8;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #1f2937;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 24px;
+}
+
+/* Header keeps the navigation in the same width as the main content. */
+.page-header {
+  width: 100%;
+  max-width: 1100px;
+  margin-bottom: 24px;
+}
+
+/* Main content is arranged in a centered vertical column. */
+.page-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Navigation bar with links to page sections. */
+.nav-bar {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Navigation button styling. */
+.nav-button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1f2937;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    transform 0.08s ease;
+}
+
+.nav-button:hover {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+  transform: translateY(-1px);
+}
+
+/* Active navigation link shows which section the user is viewing. */
+.nav-button.active {
+  background: #c7d2fe;
+  border-color: #a5b4fc;
+  color: #1e3a8a;
+  box-shadow: 0 6px 14px rgba(99, 102, 241, 0.12);
+}
+
+/* On small screens, navigation buttons stack vertically. */
+@media (max-width: 520px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* Sections targeted by the navigation links. */
+.section {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid #e6eef8;
+  padding: 18px 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+}
+
+/* Clicking a navigation link scrolls smoothly to the section. */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Card row. Flex lets cards wrap to a new line when space is limited. */
+.box-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Button row below the cards. */
+.button-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: 420px;
+  margin-top: 16px;
+}
+
+/* Styling for one card. */
+.box {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+  width: 320px;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Logo inside a card. */
+.box-logo {
+  display: block;
+  width: 128px;
+  height: auto;
+  margin-bottom: 18px;
+}
+
+/* Card moves up slightly on hover. */
+.box:hover {
+  transform: translateY(-4px);
+  border-color: #60a5fa;
+}
+
+.box h2 {
+  margin-bottom: 12px;
+  font-size: 1.25rem;
+}
+
+.box p {
+  line-height: 1.65;
+  color: #374151;
+}
+
+/* Main action button styling. */
+.action-button {
+  display: inline-flex;
+  flex: 0 0 auto;
+  min-width: 140px;
+  margin: 0;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 999px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+/* Button styling on hover. */
+.action-button:hover {
+  background-color: #d8cf1d;
+  transform: translateY(-1px);
+}
+
+/* Footer stays at the bottom and centers its content. */
+.page-footer {
+  margin-top: auto;
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-top: 1px solid #d1d5db;
+  border-radius: 16px 16px 0 0;
+}
+
+/* Footer logo size. */
+.footer-logo {
+  height: 36px;
+  width: auto;
+}
